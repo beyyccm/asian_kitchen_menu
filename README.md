@@ -31,7 +31,9 @@ Butonlar ve menü içerikleri JavaScript ile dinamik olarak üretilir ve kategor
    - `https://KULLANICI_ADI.github.io/REPO_ADI/`
 
 ### Canlı Site
-[Canlı Site](https://github-username.github.io/repository-name)
+### Canlı Site
+[asian_kitchen_menu](https://beyyccm.github.io/asian_kitchen_menu/)
+
 
 ### Ekran Görüntüsü
 ![Ekran Görüntüsü](screenshot.gif)
